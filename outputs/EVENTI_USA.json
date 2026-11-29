@@ -1,49 +1,7 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-11-28 20:03:11",
+  "last_update": "2026-11-29 01:16:04",
   "items": [
-    {
-      "title": "[COLOR cyan][28/11 22:00][/COLOR] [COLOR gold]Montreal Canadiens vs Vegas Golden Knights[/COLOR] - [COLOR lime]Sportstnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@1@@CA",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 22:00 | NHL | Hockey | Lang: CA"
-    },
-    {
-      "title": "[COLOR cyan][28/11 22:00][/COLOR] [COLOR gold]Montreal Canadiens vs Vegas Golden Knights[/COLOR] - [COLOR lime]Sportstnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@1@@CA",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 22:00 | NHL | Hockey | Lang: CA"
-    },
-    {
-      "title": "[COLOR cyan][28/11 22:00][/COLOR] [COLOR gold]Montreal Canadiens vs Vegas Golden Knights[/COLOR] - [COLOR lime]Sportstnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@1@@CA",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 22:00 | NHL | Hockey | Lang: CA"
-    },
-    {
-      "title": "[COLOR cyan][28/11 23:00][/COLOR] [COLOR gold]Orlando Magic vs Washington Wizards[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@31@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 23:00 | NBA | Basketball | Lang: US"
-    },
-    {
-      "title": "[COLOR cyan][28/11 23:00][/COLOR] [COLOR gold]Orlando Magic vs Washington Wizards[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@31@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 23:00 | NBA | Basketball | Lang: US"
-    },
-    {
-      "title": "[COLOR cyan][28/11 23:00][/COLOR] [COLOR gold]Orlando Magic vs Washington Wizards[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@31@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "28-Nov 23:00 | NBA | Basketball | Lang: US"
-    },
     {
       "title": "[COLOR cyan][29/11 00:00][/COLOR] [COLOR gold]Brooklyn Nets vs Charlotte Hornets[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@32@@US",
@@ -694,6 +652,216 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "29-Nov 22:25 | NFL | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Phoenix Suns vs Utah Jazz[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@2@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Phoenix Suns vs Utah Jazz[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@2@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Phoenix Suns vs Utah Jazz[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@2@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Vancouver Canucks vs Boston Bruins[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@34@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Vancouver Canucks vs Boston Bruins[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@34@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][29/11 23:00][/COLOR] [COLOR gold]Vancouver Canucks vs Boston Bruins[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@34@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Nov 23:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Orlando Magic vs Detroit Pistons[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@3@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Orlando Magic vs Detroit Pistons[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@3@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Orlando Magic vs Detroit Pistons[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@3@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]New Orleans Pelicans vs Portland Trail Blazers[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@6@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]New Orleans Pelicans vs Portland Trail Blazers[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@6@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]New Orleans Pelicans vs Portland Trail Blazers[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@6@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Atlanta Hawks vs New York Knicks[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@9@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Atlanta Hawks vs New York Knicks[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@9@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Atlanta Hawks vs New York Knicks[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@9@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Denver Nuggets vs Toronto Raptors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Denver Nuggets vs Toronto Raptors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 00:00][/COLOR] [COLOR gold]Denver Nuggets vs Toronto Raptors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:00][/COLOR] [COLOR gold]Los Angeles Clippers vs Golden State Warriors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@7@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:00][/COLOR] [COLOR gold]Los Angeles Clippers vs Golden State Warriors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@7@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:00][/COLOR] [COLOR gold]Los Angeles Clippers vs Golden State Warriors[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@7@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:20][/COLOR] [COLOR gold]Las Vegas Raiders vs Cleveland Browns[/COLOR] - [COLOR lime]NFL+[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:20 | NFL | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:20][/COLOR] [COLOR gold]Las Vegas Raiders vs Cleveland Browns[/COLOR] - [COLOR lime]NFL+[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:20 | NFL | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 02:20][/COLOR] [COLOR gold]Las Vegas Raiders vs Cleveland Browns[/COLOR] - [COLOR lime]NFL+[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 02:20 | NFL | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 03:00][/COLOR] [COLOR gold]Minnesota Timberwolves vs Sacramento Kings[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 03:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 03:00][/COLOR] [COLOR gold]Minnesota Timberwolves vs Sacramento Kings[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 03:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 03:00][/COLOR] [COLOR gold]Minnesota Timberwolves vs Sacramento Kings[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 03:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/11 19:00][/COLOR] [COLOR gold]Ottawa Senators vs Nashville Predators[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@1@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 19:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][30/11 19:00][/COLOR] [COLOR gold]Ottawa Senators vs Nashville Predators[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@1@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 19:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][30/11 19:00][/COLOR] [COLOR gold]Ottawa Senators vs Nashville Predators[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@1@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Nov 19:00 | NHL | Hockey | Lang: CA"
     }
   ]
 }

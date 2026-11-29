@@ -1,13 +1,13 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-11-28 20:03:11",
+  "last_update": "2026-11-29 01:16:04",
   "items": [
     {
-      "title": "ITALY (24)",
+      "title": "ITALY (27)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_ITALY.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/it-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "24 canali ITALY"
+      "info": "27 canali ITALY"
     },
     {
       "title": "UNITED KINGDOM (27)",
@@ -17,46 +17,46 @@
       "info": "27 canali UNITED KINGDOM"
     },
     {
-      "title": "SPAIN (21)",
+      "title": "SPAIN (18)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_SPAIN.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/es-sphere-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "21 canali SPAIN"
+      "info": "18 canali SPAIN"
     },
     {
-      "title": "GERMANY (30)",
+      "title": "GERMANY (27)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_GERMANY.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/de-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "30 canali GERMANY"
+      "info": "27 canali GERMANY"
     },
     {
-      "title": "FRANCE (21)",
+      "title": "FRANCE (9)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_FRANCE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/fr-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "21 canali FRANCE"
+      "info": "9 canali FRANCE"
     },
     {
-      "title": "USA (99)",
+      "title": "USA (123)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "99 canali USA"
+      "info": "123 canali USA"
     },
     {
-      "title": "CANADA (15)",
+      "title": "CANADA (9)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_CANADA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/ca-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "15 canali CANADA"
+      "info": "9 canali CANADA"
     },
     {
-      "title": "PORTUGAL (9)",
+      "title": "PORTUGAL (12)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_PORTUGAL.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "9 canali PORTUGAL"
+      "info": "12 canali PORTUGAL"
     },
     {
       "title": "SWEDEN (27)",
@@ -87,11 +87,18 @@
       "info": "12 canali CECHIA"
     },
     {
-      "title": "INTERNAZIONALE (75)",
+      "title": "NORWAY (3)",
+      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_NORWAY.json",
+      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/no-circle-01.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "3 canali NORWAY"
+    },
+    {
+      "title": "INTERNAZIONALE (84)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_INTERNAZIONALE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/org-eu-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "75 canali INTERNAZIONALE"
+      "info": "84 canali INTERNAZIONALE"
     }
   ]
 }
