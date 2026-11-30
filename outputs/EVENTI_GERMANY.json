@@ -1,69 +1,90 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-11-29 17:51:57",
+  "last_update": "2026-11-30 00:16:52",
   "items": [
     {
-      "title": "[COLOR cyan][29/11 17:00][/COLOR] [COLOR gold]Salzburg vs LASK Linz[/COLOR] - [COLOR lime]Sky Sport Austria 1[/COLOR] [COLOR orange][at][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@100@@AT",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "29-Nov 17:00 | Austria Bundesliga | Football | Lang: AT"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Stuttgart vs Dynamo Dresden[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 17:00][/COLOR] [COLOR gold]Salzburg vs LASK Linz[/COLOR] - [COLOR lime]Sky Sport Austria 1[/COLOR] [COLOR orange][at][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@100@@AT",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "29-Nov 17:00 | Austria Bundesliga | Football | Lang: AT"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Stuttgart vs Dynamo Dresden[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 17:00][/COLOR] [COLOR gold]Salzburg vs LASK Linz[/COLOR] - [COLOR lime]Sky Sport Austria 1[/COLOR] [COLOR orange][at][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@100@@AT",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "29-Nov 17:00 | Austria Bundesliga | Football | Lang: AT"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Stuttgart vs Dynamo Dresden[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 17:30][/COLOR] [COLOR gold]Hoffenheim vs Augsburg[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@18@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "29-Nov 17:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Holstein Kiel vs Köln[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 17:30][/COLOR] [COLOR gold]Hoffenheim vs Augsburg[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@18@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "29-Nov 17:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Holstein Kiel vs Köln[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 17:30][/COLOR] [COLOR gold]Hoffenheim vs Augsburg[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@18@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "29-Nov 17:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 18:00][/COLOR] [COLOR gold]Holstein Kiel vs Köln[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 18:00 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 19:30][/COLOR] [COLOR gold]Borussia Dortmund vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "29-Nov 19:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Bayern München vs Hertha BSC[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 19:30][/COLOR] [COLOR gold]Borussia Dortmund vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "29-Nov 19:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Bayern München vs Hertha BSC[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][29/11 19:30][/COLOR] [COLOR gold]Borussia Dortmund vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "29-Nov 19:30 | Germany Bundesliga | Football | Lang: DE"
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Bayern München vs Hertha BSC[/COLOR] - [COLOR lime]Sky Sport 2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@12@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/8/88/Sky_Sport_2_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830144002",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Borussia M'gladbach vs Darmstadt 98[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Borussia M'gladbach vs Darmstadt 98[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][01/12 20:45][/COLOR] [COLOR gold]Borussia M'gladbach vs Darmstadt 98[/COLOR] - [COLOR lime]Sky Sport 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://static.wikia.nocookie.net/logopedia/images/5/5d/Sky_Sport_3_NZ.svg/revision/latest/scale-to-width-down/512?cb=20230830143951",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nz-circle-01.png",
+      "info": "01-Dec 20:45 | Germany DFB Pokal | Football | Lang: DE"
     }
   ]
 }
