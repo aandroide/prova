@@ -1,112 +1,7 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-02 10:54:23",
+  "last_update": "2026-12-03 13:26:27",
   "items": [
-    {
-      "title": "[COLOR cyan][02/12 12:00][/COLOR] [COLOR gold]Siarka Tarnobrzeg vs Stal Rzeszow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 12:00][/COLOR] [COLOR gold]Siarka Tarnobrzeg vs Stal Rzeszow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 12:00][/COLOR] [COLOR gold]Siarka Tarnobrzeg vs Stal Rzeszow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 15:00][/COLOR] [COLOR gold]Tychy 71 vs Chrobry Głogow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 15:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 15:00][/COLOR] [COLOR gold]Tychy 71 vs Chrobry Głogow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 15:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 15:00][/COLOR] [COLOR gold]Tychy 71 vs Chrobry Głogow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 15:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 18:00][/COLOR] [COLOR gold]Odra Opole vs Ruch Chorzow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 18:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 18:00][/COLOR] [COLOR gold]Odra Opole vs Ruch Chorzow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 18:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 18:00][/COLOR] [COLOR gold]Odra Opole vs Ruch Chorzow[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 18:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 21:00][/COLOR] [COLOR gold]Polonia Warszawa vs Rakow Czestochowa[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 21:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 21:00][/COLOR] [COLOR gold]Polonia Warszawa vs Rakow Czestochowa[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 21:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][02/12 21:00][/COLOR] [COLOR gold]Polonia Warszawa vs Rakow Czestochowa[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Dec 21:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][03/12 12:00][/COLOR] [COLOR gold]Gornik Łeczna vs Wisła Płock[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "03-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][03/12 12:00][/COLOR] [COLOR gold]Gornik Łeczna vs Wisła Płock[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "03-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
-    {
-      "title": "[COLOR cyan][03/12 12:00][/COLOR] [COLOR gold]Gornik Łeczna vs Wisła Płock[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@60@@PL",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "03-Dec 12:00 | Poland Puchar Polski | Football | Lang: PL"
-    },
     {
       "title": "[COLOR cyan][03/12 17:00][/COLOR] [COLOR gold]Nieciecza vs Jagiellonia Białystok[/COLOR] - [COLOR lime]TVP Sport[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@60@@PL",
@@ -232,6 +127,69 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "05-Dec 20:15 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 12:15][/COLOR] [COLOR gold]Radomiak Radom vs Rakow Czestochowa[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 12:15 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 12:15][/COLOR] [COLOR gold]Radomiak Radom vs Rakow Czestochowa[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 12:15 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 12:15][/COLOR] [COLOR gold]Radomiak Radom vs Rakow Czestochowa[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 12:15 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 14:45][/COLOR] [COLOR gold]Pogon Szczecin vs Gornik Zabrze[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 14:45 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 14:45][/COLOR] [COLOR gold]Pogon Szczecin vs Gornik Zabrze[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 14:45 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 14:45][/COLOR] [COLOR gold]Pogon Szczecin vs Gornik Zabrze[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 14:45 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 17:30][/COLOR] [COLOR gold]Piast Gliwice vs Jagiellonia Białystok[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 17:30 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 17:30][/COLOR] [COLOR gold]Piast Gliwice vs Jagiellonia Białystok[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 17:30 | Poland Ekstraklasa | Football | Lang: PL"
+    },
+    {
+      "title": "[COLOR cyan][06/12 17:30][/COLOR] [COLOR gold]Piast Gliwice vs Jagiellonia Białystok[/COLOR] - [COLOR lime]Canal+ Sport 3[/COLOR] [COLOR orange][pl][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@60@@PL",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "06-Dec 17:30 | Poland Ekstraklasa | Football | Lang: PL"
     }
   ]
 }
