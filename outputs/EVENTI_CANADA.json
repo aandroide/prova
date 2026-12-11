@@ -1,27 +1,48 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-06 23:22:54",
+  "last_update": "2026-12-11 20:53:45",
   "items": [
     {
-      "title": "[COLOR cyan][07/12 00:30][/COLOR] [COLOR gold]Vancouver Whitecaps vs SJ Earthquakes[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@81@@US",
+      "title": "[COLOR cyan][13/12 00:30][/COLOR] [COLOR gold]New England vs Charlotte[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@1@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "07-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
+      "info": "13-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
     },
     {
-      "title": "[COLOR cyan][07/12 00:30][/COLOR] [COLOR gold]Vancouver Whitecaps vs SJ Earthquakes[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@81@@US",
+      "title": "[COLOR cyan][13/12 00:30][/COLOR] [COLOR gold]New England vs Charlotte[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@1@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "07-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
+      "info": "13-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
     },
     {
-      "title": "[COLOR cyan][07/12 00:30][/COLOR] [COLOR gold]Vancouver Whitecaps vs SJ Earthquakes[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@81@@US",
+      "title": "[COLOR cyan][13/12 00:30][/COLOR] [COLOR gold]New England vs Charlotte[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@1@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "07-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
+      "info": "13-Dec 00:30 | USA/Canada Major League Soccer | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][13/12 03:00][/COLOR] [COLOR gold]Vancouver Whitecaps vs St. Louis City[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "13-Dec 03:00 | USA/Canada Major League Soccer | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][13/12 03:00][/COLOR] [COLOR gold]Vancouver Whitecaps vs St. Louis City[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "13-Dec 03:00 | USA/Canada Major League Soccer | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][13/12 03:00][/COLOR] [COLOR gold]Vancouver Whitecaps vs St. Louis City[/COLOR] - [COLOR lime]Apple TV[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@1@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "13-Dec 03:00 | USA/Canada Major League Soccer | Football | Lang: US"
     }
   ]
 }
