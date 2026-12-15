@@ -1,28 +1,7 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-14 07:54:38",
+  "last_update": "2026-12-15 05:08:36",
   "items": [
-    {
-      "title": "[COLOR cyan][14/12 21:00][/COLOR] [COLOR gold]Hull City vs Tottenham Hotspur[/COLOR] - [COLOR lime]USA Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@10@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "14-Dec 21:00 | England Premier League | Football | Lang: US"
-    },
-    {
-      "title": "[COLOR cyan][14/12 21:00][/COLOR] [COLOR gold]Hull City vs Tottenham Hotspur[/COLOR] - [COLOR lime]USA Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@10@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "14-Dec 21:00 | England Premier League | Football | Lang: US"
-    },
-    {
-      "title": "[COLOR cyan][14/12 21:00][/COLOR] [COLOR gold]Hull City vs Tottenham Hotspur[/COLOR] - [COLOR lime]USA Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@10@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "14-Dec 21:00 | England Premier League | Football | Lang: US"
-    },
     {
       "title": "[COLOR cyan][15/12 20:45][/COLOR] [COLOR gold]Doncaster Rovers vs Oxford United[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@31@@GB",
@@ -190,6 +169,27 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "16-Dec 21:00 | England League Cup | Football | Lang: FR"
+    },
+    {
+      "title": "[COLOR cyan][17/12 21:00][/COLOR] [COLOR gold]Fleetwood Town vs Everton[/COLOR] - [COLOR lime]Sky Sports Main Event[/COLOR] [COLOR orange][gb][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@4@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "17-Dec 21:00 | England League Cup | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][17/12 21:00][/COLOR] [COLOR gold]Fleetwood Town vs Everton[/COLOR] - [COLOR lime]Sky Sports Main Event[/COLOR] [COLOR orange][gb][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@4@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "17-Dec 21:00 | England League Cup | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][17/12 21:00][/COLOR] [COLOR gold]Fleetwood Town vs Everton[/COLOR] - [COLOR lime]Sky Sports Main Event[/COLOR] [COLOR orange][gb][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@4@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "17-Dec 21:00 | England League Cup | Football | Lang: GB"
     }
   ]
 }
