@@ -1,132 +1,195 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-13 17:43:38",
+  "last_update": "2026-12-16 01:12:18",
   "items": [
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Straubing Tigers vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Nurnberg vs Osnabruck[/COLOR] - [COLOR lime]Sky Sport Bundesliga 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Nurnberg vs Osnabruck[/COLOR] - [COLOR lime]Sky Sport Bundesliga 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Nurnberg vs Osnabruck[/COLOR] - [COLOR lime]Sky Sport Bundesliga 3[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@13@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Energie Cottbus vs Holstein Kiel[/COLOR] - [COLOR lime]Sky Sport Bundesliga 4[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@14@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Energie Cottbus vs Holstein Kiel[/COLOR] - [COLOR lime]Sky Sport Bundesliga 4[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@14@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 18:30][/COLOR] [COLOR gold]Energie Cottbus vs Holstein Kiel[/COLOR] - [COLOR lime]Sky Sport Bundesliga 4[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@14@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 18:30 | Germany Bundesliga 2 | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Straubing Tigers vs Bremerhaven[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@94@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Straubing Tigers vs Bremerhaven[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@94@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Straubing Tigers vs Bremerhaven[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@94@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Iserlohn Roosters vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@95@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Iserlohn Roosters vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@95@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Iserlohn Roosters vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@95@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Grizzly Wolfsburg vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@96@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Grizzly Wolfsburg vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@96@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Grizzly Wolfsburg vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@96@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Eisbaren Berlin vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@97@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Straubing Tigers vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Eisbaren Berlin vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
       "myresolve": "sansat@@97@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Straubing Tigers vs Schwenninger[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Eisbaren Berlin vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
       "myresolve": "sansat@@97@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Lowen Frankfurt vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Augsburger Panther vs Krefeld Pinguine[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@98@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Lowen Frankfurt vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Augsburger Panther vs Krefeld Pinguine[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
       "myresolve": "sansat@@98@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Lowen Frankfurt vs EHC Red Bull Munchen[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Augsburger Panther vs Krefeld Pinguine[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
       "myresolve": "sansat@@98@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Adler Mannheim vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Adler Mannheim vs Lowen Frankfurt[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
       "myresolve": "sansat@@99@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Adler Mannheim vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Adler Mannheim vs Lowen Frankfurt[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
       "myresolve": "sansat@@99@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 16:30][/COLOR] [COLOR gold]Adler Mannheim vs Nurnberg Ice Tigers[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "title": "[COLOR cyan][18/12 19:30][/COLOR] [COLOR gold]Adler Mannheim vs Lowen Frankfurt[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
       "myresolve": "sansat@@99@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 16:30 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 19:30 | Germany DEL | Hockey | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 17:30][/COLOR] [COLOR gold]Hoffenheim vs Bayern Munchen[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "13-Dec 17:30 | Germany Bundesliga | Football | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 17:30][/COLOR] [COLOR gold]Hoffenheim vs Bayern Munchen[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "13-Dec 17:30 | Germany Bundesliga | Football | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 17:30][/COLOR] [COLOR gold]Hoffenheim vs Bayern Munchen[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "13-Dec 17:30 | Germany Bundesliga | Football | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 19:00][/COLOR] [COLOR gold]Augsburger Panther vs Iserlohn Roosters[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@99@@DE",
+      "title": "[COLOR cyan][18/12 20:30][/COLOR] [COLOR gold]Bayern Munchen vs Werder Bremen[/COLOR] - [COLOR lime]Sky Sport Bundesliga 1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@11@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 19:00 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 20:30 | Germany Bundesliga | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 19:00][/COLOR] [COLOR gold]Augsburger Panther vs Iserlohn Roosters[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@99@@DE",
+      "title": "[COLOR cyan][18/12 20:30][/COLOR] [COLOR gold]Bayern Munchen vs Werder Bremen[/COLOR] - [COLOR lime]Sky Sport Bundesliga 1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@11@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 19:00 | Germany DEL | Hockey | Lang: DE"
+      "info": "18-Dec 20:30 | Germany Bundesliga | Football | Lang: DE"
     },
     {
-      "title": "[COLOR cyan][13/12 19:00][/COLOR] [COLOR gold]Augsburger Panther vs Iserlohn Roosters[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@99@@DE",
+      "title": "[COLOR cyan][18/12 20:30][/COLOR] [COLOR gold]Bayern Munchen vs Werder Bremen[/COLOR] - [COLOR lime]Sky Sport Bundesliga 1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@11@@DE",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "13-Dec 19:00 | Germany DEL | Hockey | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 19:30][/COLOR] [COLOR gold]Werder Bremen vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 1[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "13-Dec 19:30 | Germany Bundesliga | Football | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 19:30][/COLOR] [COLOR gold]Werder Bremen vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 2[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "13-Dec 19:30 | Germany Bundesliga | Football | Lang: DE"
-    },
-    {
-      "title": "[COLOR cyan][13/12 19:30][/COLOR] [COLOR gold]Werder Bremen vs Bayer Leverkusen[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][de][/COLOR] [COLOR yellow]Link 3[/COLOR]",
-      "myresolve": "sansat@@17@@DE",
-      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
-      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
-      "info": "13-Dec 19:30 | Germany Bundesliga | Football | Lang: DE"
+      "info": "18-Dec 20:30 | Germany Bundesliga | Football | Lang: DE"
     }
   ]
 }
