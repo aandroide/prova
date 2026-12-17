@@ -1,27 +1,27 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-16 21:44:32",
+  "last_update": "2026-12-17 02:25:42",
   "items": [
     {
-      "title": "ITALY (21)",
+      "title": "ITALY (18)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_ITALY.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/it-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "21 canali ITALY"
+      "info": "18 canali ITALY"
     },
     {
-      "title": "UNITED KINGDOM (63)",
+      "title": "UNITED KINGDOM (57)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_UNITED_KINGDOM.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/uk-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "63 canali UNITED KINGDOM"
+      "info": "57 canali UNITED KINGDOM"
     },
     {
-      "title": "SPAIN (33)",
+      "title": "SPAIN (21)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_SPAIN.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/es-sphere-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "33 canali SPAIN"
+      "info": "21 canali SPAIN"
     },
     {
       "title": "GERMANY (54)",
@@ -52,11 +52,11 @@
       "info": "3 canali CANADA"
     },
     {
-      "title": "PORTUGAL (15)",
+      "title": "PORTUGAL (12)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_PORTUGAL.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "15 canali PORTUGAL"
+      "info": "12 canali PORTUGAL"
     },
     {
       "title": "SWEDEN (66)",
@@ -87,11 +87,11 @@
       "info": "57 canali EUROPA"
     },
     {
-      "title": "INTERNAZIONALE (117)",
+      "title": "INTERNAZIONALE (111)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_INTERNAZIONALE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/org-eu-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "117 canali INTERNAZIONALE"
+      "info": "111 canali INTERNAZIONALE"
     }
   ]
 }
