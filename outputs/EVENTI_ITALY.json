@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-20 06:20:17",
+  "last_update": "2026-12-20 13:20:15",
   "items": [
     {
       "title": "[COLOR cyan][20/12 12:30][/COLOR] [COLOR gold]Fiorentina vs Bologna[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR] [COLOR yellow]Link 1[/COLOR]",
@@ -106,6 +106,48 @@
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
       "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
       "info": "20-Dec 20:45 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]Canale 5[/COLOR] [COLOR orange][it][/COLOR] [COLOR yellow]Link 1[/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]Canale 5[/COLOR] [COLOR orange][it][/COLOR] [COLOR yellow]Link 2[/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][22/12 21:00][/COLOR] [COLOR gold]Internazionale vs Lazio[/COLOR] - [COLOR lime]Canale 5[/COLOR] [COLOR orange][it][/COLOR] [COLOR yellow]Link 3[/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "22-Dec 21:00 | Italy Supercoppa Italiana | Football | Lang: IT"
     }
   ]
 }

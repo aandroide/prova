@@ -1,13 +1,13 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-20 06:20:17",
+  "last_update": "2026-12-20 13:20:15",
   "items": [
     {
-      "title": "ITALY (15)",
+      "title": "ITALY (21)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_ITALY.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/it-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "15 canali ITALY"
+      "info": "21 canali ITALY"
     },
     {
       "title": "UNITED KINGDOM (18)",
@@ -17,11 +17,11 @@
       "info": "18 canali UNITED KINGDOM"
     },
     {
-      "title": "SPAIN (21)",
+      "title": "SPAIN (24)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_SPAIN.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/es-sphere-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "21 canali SPAIN"
+      "info": "24 canali SPAIN"
     },
     {
       "title": "GERMANY (39)",
@@ -31,18 +31,18 @@
       "info": "39 canali GERMANY"
     },
     {
-      "title": "USA (99)",
+      "title": "USA (144)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "99 canali USA"
+      "info": "144 canali USA"
     },
     {
-      "title": "PORTUGAL (15)",
+      "title": "PORTUGAL (21)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_PORTUGAL.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "15 canali PORTUGAL"
+      "info": "21 canali PORTUGAL"
     },
     {
       "title": "FINLAND (9)",
