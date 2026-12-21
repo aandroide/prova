@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-21 08:55:05",
+  "last_update": "2026-12-21 18:57:58",
   "items": [
     {
       "title": "ITALY (6)",
@@ -24,11 +24,18 @@
       "info": "6 canali SPAIN"
     },
     {
-      "title": "USA (48)",
+      "title": "GERMANY (21)",
+      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_GERMANY.json",
+      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/de-circle-01.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "21 canali GERMANY"
+    },
+    {
+      "title": "USA (90)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "48 canali USA"
+      "info": "90 canali USA"
     },
     {
       "title": "PORTUGAL (12)",
@@ -52,11 +59,11 @@
       "info": "3 canali NORWAY"
     },
     {
-      "title": "INTERNAZIONALE (18)",
+      "title": "INTERNAZIONALE (45)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_INTERNAZIONALE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/org-eu-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "18 canali INTERNAZIONALE"
+      "info": "45 canali INTERNAZIONALE"
     }
   ]
 }
