@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-26 03:00:27",
+  "last_update": "2026-12-26 09:59:19",
   "items": [
     {
       "title": "ITALY (9)",
@@ -24,11 +24,11 @@
       "info": "18 canali GERMANY"
     },
     {
-      "title": "USA (117)",
+      "title": "USA (102)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "117 canali USA"
+      "info": "102 canali USA"
     },
     {
       "title": "PORTUGAL (3)",
@@ -50,6 +50,13 @@
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/fi-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "24 canali FINLAND"
+    },
+    {
+      "title": "CECHIA (21)",
+      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_CECHIA.json",
+      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/cz-circle-01.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "21 canali CECHIA"
     },
     {
       "title": "EUROPA (3)",
