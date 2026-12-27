@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-27 00:49:32",
+  "last_update": "2026-12-27 07:15:36",
   "items": [
     {
       "title": "ITALY (9)",
@@ -24,11 +24,11 @@
       "info": "18 canali GERMANY"
     },
     {
-      "title": "USA (147)",
+      "title": "USA (90)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "147 canali USA"
+      "info": "90 canali USA"
     },
     {
       "title": "PORTUGAL (21)",
