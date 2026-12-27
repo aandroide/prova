@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-27 19:47:40",
+  "last_update": "2026-12-27 23:54:41",
   "items": [
     {
       "title": "[COLOR cyan][28/12 19:00][/COLOR] [COLOR gold]Maritimo vs Sporting Braga[/COLOR] - [COLOR lime]Sport TV2[/COLOR] [COLOR orange][pt][/COLOR]",
@@ -24,25 +24,25 @@
       "info": "28-Dec 21:45 | Portugal Primeira Liga | Football | Lang: PT"
     },
     {
-      "title": "[COLOR cyan][29/12 19:00][/COLOR] [COLOR gold]Marítimo vs Sporting Braga[/COLOR] - [COLOR lime]Sport TV2[/COLOR] [COLOR orange][pt][/COLOR]",
+      "title": "[COLOR cyan][29/12 19:45][/COLOR] [COLOR gold]Casa Pia vs Famalicao[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
       "myresolve": "sansat@@21@@PT",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "29-Dec 19:00 | Portugal Primeira Liga | Football | Lang: PT"
-    },
-    {
-      "title": "[COLOR cyan][29/12 19:45][/COLOR] [COLOR gold]Gil Vicente vs Arouca[/COLOR] - [COLOR lime]Sport TV3[/COLOR] [COLOR orange][pt][/COLOR]",
-      "myresolve": "sansat@@22@@PT",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "29-Dec 19:45 | Portugal Primeira Liga | Football | Lang: PT"
     },
     {
-      "title": "[COLOR cyan][29/12 21:45][/COLOR] [COLOR gold]Porto vs Nacional[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "title": "[COLOR cyan][29/12 21:45][/COLOR] [COLOR gold]Benfica vs Sporting CP[/COLOR] - [COLOR lime]Benfica TV[/COLOR] [COLOR orange][pt][/COLOR]",
       "myresolve": "sansat@@21@@PT",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "29-Dec 21:45 | Portugal Primeira Liga | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][29/12 21:45][/COLOR] [COLOR gold]Benfica vs Sporting CP[/COLOR] - [COLOR lime]beIN SPORTS[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@39@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "29-Dec 21:45 | Portugal Primeira Liga | Football | Lang: US"
     }
   ]
 }
