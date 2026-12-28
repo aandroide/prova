@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-28 06:34:13",
+  "last_update": "2026-12-28 17:49:52",
   "items": [
     {
       "title": "[COLOR cyan][28/12 19:00][/COLOR] [COLOR gold]Maritimo vs Sporting Braga[/COLOR] - [COLOR lime]Sport TV2[/COLOR] [COLOR orange][pt][/COLOR]",
@@ -43,6 +43,13 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "29-Dec 21:45 | Portugal Primeira Liga | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/12 21:15][/COLOR] [COLOR gold]Estoril vs Alverca[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@21@@PT",
+      "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "30-Dec 21:15 | Portugal Primeira Liga | Football | Lang: PT"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-28 06:34:13",
+  "last_update": "2026-12-28 17:49:52",
   "items": [
     {
       "title": "[COLOR cyan][29/12 19:00][/COLOR] [COLOR gold]Wrexham vs Blackburn Rovers[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
@@ -106,6 +106,62 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "29-Dec 21:15 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Manchester United vs Sunderland[/COLOR] - [COLOR lime]Sky Sports Main Event[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@1@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Newcastle United vs Nottingham Forest[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@4@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Fulham vs Arsenal[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@5@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Coventry City vs Brentford[/COLOR] - [COLOR lime]Sky Sports Tennis[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@6@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Crystal Palace vs AFC Bournemouth[/COLOR] - [COLOR lime]Sky Sports Golf[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@7@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 21:15][/COLOR] [COLOR gold]Aston Villa vs Liverpool[/COLOR] - [COLOR lime]Sky Sports Premier League[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@2@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 21:15 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][30/12 21:15][/COLOR] [COLOR gold]Aston Villa vs Liverpool[/COLOR] - [COLOR lime]USA Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 21:15 | England Premier League | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][30/12 21:15][/COLOR] [COLOR gold]Ipswich Town vs Chelsea[/COLOR] - [COLOR lime]Sky Sports Cricket[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@3@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "30-Dec 21:15 | England Premier League | Football | Lang: GB"
     }
   ]
 }
