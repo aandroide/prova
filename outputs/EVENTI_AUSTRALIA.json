@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-28 17:49:52",
+  "last_update": "2026-12-29 01:54:42",
   "items": [
     {
       "title": "[COLOR cyan][30/12 09:40][/COLOR] [COLOR gold]Brisbane Roar vs Perth Glory[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
@@ -8,6 +8,13 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "30-Dec 09:40 | Australia A-League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][31/12 09:00][/COLOR] [COLOR gold]Central Coast Mariners vs Melbourne City[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@1@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "31-Dec 09:00 | Australia A-League | Football | Lang: GB"
     }
   ]
 }
