@@ -1,13 +1,13 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 06:28:06",
+  "last_update": "2026-12-30 15:11:13",
   "items": [
     {
-      "title": "UNITED KINGDOM (8)",
+      "title": "UNITED KINGDOM (21)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_UNITED_KINGDOM.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/uk-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "8 canali UNITED KINGDOM"
+      "info": "21 canali UNITED KINGDOM"
     },
     {
       "title": "GERMANY (2)",
@@ -17,11 +17,11 @@
       "info": "2 canali GERMANY"
     },
     {
-      "title": "USA (22)",
+      "title": "USA (33)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_USA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/us-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "22 canali USA"
+      "info": "33 canali USA"
     },
     {
       "title": "PORTUGAL (2)",
@@ -52,18 +52,18 @@
       "info": "7 canali CECHIA"
     },
     {
-      "title": "AUSTRALIA (2)",
+      "title": "AUSTRALIA (3)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_AUSTRALIA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/au-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "2 canali AUSTRALIA"
+      "info": "3 canali AUSTRALIA"
     },
     {
-      "title": "INTERNAZIONALE (8)",
+      "title": "INTERNAZIONALE (14)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_INTERNAZIONALE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/org-eu-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "8 canali INTERNAZIONALE"
+      "info": "14 canali INTERNAZIONALE"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 06:28:06",
+  "last_update": "2026-12-30 15:11:13",
   "items": [
     {
       "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Manchester United vs Sunderland[/COLOR] - [COLOR lime]Sky Sports Main Event[/COLOR] [COLOR orange][gb][/COLOR]",
@@ -10,11 +10,11 @@
       "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
     },
     {
-      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Newcastle United vs Nottingham Forest[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
-      "myresolve": "sansat@@4@@GB",
+      "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Newcastle United vs Nottingham Forest[/COLOR] - [COLOR lime]HUB Premier 4[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@4@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "30-Dec 20:30 | England Premier League | Football | Lang: GB"
+      "info": "30-Dec 20:30 | England Premier League | Football | Lang: US"
     },
     {
       "title": "[COLOR cyan][30/12 20:30][/COLOR] [COLOR gold]Fulham vs Arsenal[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
@@ -57,6 +57,97 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "30-Dec 21:15 | England Premier League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 13:30][/COLOR] [COLOR gold]Millwall vs Wolverhampton Wanderers[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@5@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 13:30 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Bristol City vs West Ham United[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Birmingham City vs Portsmouth[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@31@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Derby County vs Blackburn Rovers[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@32@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Middlesbrough vs Preston North End[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@33@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Norwich City vs Lincoln City[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@34@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Southampton vs Cardiff City[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@35@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Swansea City vs Charlton Athletic[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@36@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Watford vs Queens Park Rangers[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@37@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]West Bromwich Albion vs Stoke City[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@38@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 16:00][/COLOR] [COLOR gold]Wrexham vs Bolton Wanderers[/COLOR] - [COLOR lime]Sky Sports+[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@39@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 16:00 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 18:30][/COLOR] [COLOR gold]Burnley vs Sheffield United[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@5@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 18:30 | England Championship | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 21:00][/COLOR] [COLOR gold]Leeds United vs Everton[/COLOR] - [COLOR lime]USA Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 21:00 | England Premier League | Football | Lang: US"
     }
   ]
 }

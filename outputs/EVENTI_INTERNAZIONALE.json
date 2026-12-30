@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 06:28:06",
+  "last_update": "2026-12-30 15:11:13",
   "items": [
     {
       "title": "[COLOR cyan][30/12 18:30][/COLOR] [COLOR gold]Anadolu Efes vs Barcelona[/COLOR] - [COLOR lime]Magenta Sport[/COLOR] [COLOR orange][de][/COLOR]",
@@ -57,6 +57,48 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "31-Dec 18:00 | Saudi Arabia Pro League | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 01:30][/COLOR] [COLOR gold]Missouri vs Baylor[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
+      "info": "01-Jan 01:30 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 15:00][/COLOR] [COLOR gold]NEOM vs Al-Ahli[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
+      "myresolve": "sansat@@20@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 15:00 | Saudi Arabia Pro League | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][01/01 17:30][/COLOR] [COLOR gold]Al Nassr vs Al Hilal[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
+      "myresolve": "sansat@@20@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 17:30 | Saudi Arabia Pro League | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][01/01 17:30][/COLOR] [COLOR gold]Al Nassr vs Al Hilal[/COLOR] - [COLOR lime]Fox Sports 2[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@82@@US",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Fox_sports_2_logo.svg/512px-Fox_sports_2_logo.svg.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/ar-circle-01.png",
+      "info": "01-Jan 17:30 | Saudi Arabia Pro League | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 18:00][/COLOR] [COLOR gold]Notre Dame vs Iowa[/COLOR] - [COLOR lime]TNT[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 18:00 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 22:00][/COLOR] [COLOR gold]University of Georgia vs BYU[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
+      "info": "01-Jan 22:00 | NCAA | American Football | Lang: US"
     }
   ]
 }

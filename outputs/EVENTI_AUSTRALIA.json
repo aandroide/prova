@@ -1,20 +1,27 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 06:28:06",
+  "last_update": "2026-12-30 15:11:13",
   "items": [
-    {
-      "title": "[COLOR cyan][30/12 09:40][/COLOR] [COLOR gold]Brisbane Roar vs Perth Glory[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
-      "myresolve": "sansat@@1@@GB",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "30-Dec 09:40 | Australia A-League | Football | Lang: GB"
-    },
     {
       "title": "[COLOR cyan][31/12 09:00][/COLOR] [COLOR gold]Central Coast Mariners vs Melbourne City[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
       "myresolve": "sansat@@1@@GB",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "31-Dec 09:00 | Australia A-League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 05:00][/COLOR] [COLOR gold]Auckland vs Adelaide United[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@1@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 05:00 | Australia A-League | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][01/01 09:00][/COLOR] [COLOR gold]Western Sydney Wanderers vs Macarthur[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@1@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 09:00 | Australia A-League | Football | Lang: GB"
     }
   ]
 }

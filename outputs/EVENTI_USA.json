@@ -1,14 +1,7 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 06:28:06",
+  "last_update": "2026-12-30 15:11:13",
   "items": [
-    {
-      "title": "[COLOR cyan][30/12 04:30][/COLOR] [COLOR gold]Houston Rockets vs Los Angeles Lakers[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR]",
-      "myresolve": "sansat@@31@@US",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "30-Dec 04:30 | NBA | Basketball | Lang: US"
-    },
     {
       "title": "[COLOR cyan][30/12 22:00][/COLOR] [COLOR gold]Washington Capitals vs New York Islanders[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
       "myresolve": "sansat@@9@@CA",
@@ -155,6 +148,90 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "31-Dec 22:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 00:00][/COLOR] [COLOR gold]Brooklyn Nets vs Sacramento Kings[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@2@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 00:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 00:00][/COLOR] [COLOR gold]Colorado Avalanche vs Utah Mammoth[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@6@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 00:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 02:00][/COLOR] [COLOR gold]Los Angeles Lakers vs New Orleans Pelicans[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@3@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 02:00][/COLOR] [COLOR gold]Miami Heat vs Oklahoma City Thunder[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@4@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 02:00][/COLOR] [COLOR gold]New York Knicks vs Phoenix Suns[/COLOR] - [COLOR lime]NBA League Pass[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@5@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 02:00 | NBA | Basketball | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 02:00][/COLOR] [COLOR gold]Winnipeg Jets vs Calgary Flames[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@7@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 02:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 02:15][/COLOR] [COLOR gold]Baltimore Ravens vs Cincinnati Bengals[/COLOR] - [COLOR lime]NFL+[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@10@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 02:15 | NFL | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][01/01 03:00][/COLOR] [COLOR gold]New York Rangers vs Dallas Stars[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@9@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 03:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 20:00][/COLOR] [COLOR gold]Florida Panthers vs Nashville Predators[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@1@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 20:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 21:00][/COLOR] [COLOR gold]Boston Bruins vs Chicago Blackhawks[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@2@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 21:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 22:00][/COLOR] [COLOR gold]New Jersey Devils vs Anaheim Ducks[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@3@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 22:00 | NHL | Hockey | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][01/01 22:00][/COLOR] [COLOR gold]Philadelphia Flyers vs San Jose Sharks[/COLOR] - [COLOR lime]Sportsnet+[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@4@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "01-Jan 22:00 | NHL | Hockey | Lang: CA"
     }
   ]
 }
