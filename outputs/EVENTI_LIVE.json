@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-30 15:11:13",
+  "last_update": "2026-12-30 21:24:30",
   "items": [
     {
       "title": "UNITED KINGDOM (21)",
@@ -31,27 +31,6 @@
       "info": "2 canali PORTUGAL"
     },
     {
-      "title": "SWEDEN (7)",
-      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_SWEDEN.json",
-      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/se-sphere-01.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "7 canali SWEDEN"
-    },
-    {
-      "title": "FINLAND (9)",
-      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_FINLAND.json",
-      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/fi-circle-01.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "9 canali FINLAND"
-    },
-    {
-      "title": "CECHIA (7)",
-      "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_CECHIA.json",
-      "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/cz-circle-01.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "7 canali CECHIA"
-    },
-    {
       "title": "AUSTRALIA (3)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_AUSTRALIA.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/au-circle-01.png",
@@ -59,11 +38,11 @@
       "info": "3 canali AUSTRALIA"
     },
     {
-      "title": "INTERNAZIONALE (14)",
+      "title": "INTERNAZIONALE (10)",
       "externallink": "https://raw.githubusercontent.com/aandroide/prova/main/outputs/EVENTI_INTERNAZIONALE.json",
       "thumbnail": "https://vectorflags.s3.amazonaws.com/flags/org-eu-circle-01.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "14 canali INTERNAZIONALE"
+      "info": "10 canali INTERNAZIONALE"
     }
   ]
 }
