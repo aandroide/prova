@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-31 10:56:04",
+  "last_update": "2026-12-31 18:46:03",
   "items": [
     {
       "title": "[COLOR cyan][02/01 12:30][/COLOR] [COLOR gold]Cagliari vs Genoa[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
@@ -59,6 +59,13 @@
       "info": "02-Jan 20:45 | Italy Serie A | Football | Lang: CA"
     },
     {
+      "title": "[COLOR cyan][03/01 12:30][/COLOR] [COLOR gold]Internazionale vs Sassuolo[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 12:30 | Italy Serie A | Football | Lang: US"
+    },
+    {
       "title": "[COLOR cyan][03/01 12:30][/COLOR] [COLOR gold]Internazionale vs Sassuolo[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
       "myresolve": "sansat@@47@@IT",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
@@ -66,11 +73,11 @@
       "info": "03-Jan 12:30 | Italy Serie A | Football | Lang: IT"
     },
     {
-      "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Udinese vs Atalanta[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][it][/COLOR]",
-      "myresolve": "sansat@@46@@IT",
-      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
-      "info": "03-Jan 15:00 | Italy Serie A | Football | Lang: IT"
+      "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Udinese vs Atalanta[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@8@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 15:00 | Italy Serie A | Football | Lang: US"
     },
     {
       "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Como vs Lecce[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
