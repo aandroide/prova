@@ -1,13 +1,34 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-31 02:42:42",
+  "last_update": "2026-12-31 10:56:04",
   "items": [
+    {
+      "title": "[COLOR cyan][02/01 17:00][/COLOR] [COLOR gold]Brest vs Olympique Marseille[/COLOR] - [COLOR lime]beIN Sports[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@39@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 17:00 | France Ligue 1 | Football | Lang: US"
+    },
     {
       "title": "[COLOR cyan][02/01 17:00][/COLOR] [COLOR gold]Brest vs Olympique Marseille[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
       "myresolve": "sansat@@51@@FR",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "02-Jan 17:00 | France Ligue 1 | Football | Lang: FR"
+    },
+    {
+      "title": "[COLOR cyan][02/01 21:00][/COLOR] [COLOR gold]Monaco vs Nice[/COLOR] - [COLOR lime]beIN Sports[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@39@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 21:00 | France Ligue 1 | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][02/01 21:00][/COLOR] [COLOR gold]Monaco vs Nice[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
+      "myresolve": "sansat@@54@@FR",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 21:00 | France Ligue 1 | Football | Lang: FR"
     },
     {
       "title": "[COLOR cyan][02/01 21:00][/COLOR] [COLOR gold]Troyes vs Rennes[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
@@ -31,11 +52,39 @@
       "info": "02-Jan 21:00 | France Ligue 1 | Football | Lang: FR"
     },
     {
-      "title": "[COLOR cyan][02/01 21:00][/COLOR] [COLOR gold]Monaco vs Nice[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
-      "myresolve": "sansat@@54@@FR",
+      "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Le Mans vs Olympique Lyonnais[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
+      "myresolve": "sansat@@51@@FR",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Jan 21:00 | France Ligue 1 | Football | Lang: FR"
+      "info": "03-Jan 15:00 | France Ligue 1 | Football | Lang: FR"
+    },
+    {
+      "title": "[COLOR cyan][03/01 17:15][/COLOR] [COLOR gold]Lille vs Strasbourg[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
+      "myresolve": "sansat@@51@@FR",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 17:15 | France Ligue 1 | Football | Lang: FR"
+    },
+    {
+      "title": "[COLOR cyan][03/01 17:15][/COLOR] [COLOR gold]Paris vs Le Havre[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
+      "myresolve": "sansat@@52@@FR",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 17:15 | France Ligue 1 | Football | Lang: FR"
+    },
+    {
+      "title": "[COLOR cyan][03/01 20:45][/COLOR] [COLOR gold]Lens vs PSG[/COLOR] - [COLOR lime]beIN Sports[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@39@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 20:45 | France Ligue 1 | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][03/01 20:45][/COLOR] [COLOR gold]Lens vs PSG[/COLOR] - [COLOR lime]Ligue1+[/COLOR] [COLOR orange][fr][/COLOR]",
+      "myresolve": "sansat@@51@@FR",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 20:45 | France Ligue 1 | Football | Lang: FR"
     }
   ]
 }

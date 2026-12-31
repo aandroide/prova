@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-31 02:42:42",
+  "last_update": "2026-12-31 10:56:04",
   "items": [
     {
       "title": "[COLOR cyan][31/12 18:00][/COLOR] [COLOR gold]Al Ittihad vs Al Taawon[/COLOR] - [COLOR lime]Fox Soccer Plus[/COLOR] [COLOR orange][us][/COLOR]",
@@ -52,11 +52,32 @@
       "info": "01-Jan 22:00 | NCAA | American Football | Lang: US"
     },
     {
-      "title": "[COLOR cyan][02/01 13:30][/COLOR] [COLOR gold]Dundee vs Dundee United[/COLOR] - [COLOR lime]Sky Sports Football[/COLOR] [COLOR orange][gb][/COLOR]",
-      "myresolve": "sansat@@5@@GB",
+      "title": "[COLOR cyan][02/01 02:00][/COLOR] [COLOR gold]Wake Forest vs Texas[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
+      "info": "02-Jan 02:00 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][02/01 13:30][/COLOR] [COLOR gold]Dundee vs Dundee United[/COLOR] - [COLOR lime]CBS Sports Network[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@8@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Jan 13:30 | Scotland Scottish Premiership | Football | Lang: GB"
+      "info": "02-Jan 13:30 | Scotland Scottish Premiership | Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][02/01 13:30][/COLOR] [COLOR gold]Galatasaray vs Fenerbahce[/COLOR] - [COLOR lime]beIN Sports 1[/COLOR] [COLOR orange][tr][/COLOR]",
+      "myresolve": "sansat@@91@@TR",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 13:30 | Turkey Super Lig | Football | Lang: TR"
+    },
+    {
+      "title": "[COLOR cyan][02/01 16:05][/COLOR] [COLOR gold]Bath vs Saracens[/COLOR] - [COLOR lime]Sportsnet World[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@85@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 16:05 | Premiership Rugby | Rugby | Lang: CA"
     },
     {
       "title": "[COLOR cyan][02/01 17:30][/COLOR] [COLOR gold]Al Quadisiya vs Al Khaleej[/COLOR] - [COLOR lime]Fox Soccer Plus[/COLOR] [COLOR orange][us][/COLOR]",
@@ -66,11 +87,18 @@
       "info": "02-Jan 17:30 | Saudi Arabia Pro League | Football | Lang: US"
     },
     {
-      "title": "[COLOR cyan][02/01 18:00][/COLOR] [COLOR gold]Galatasaray vs Eyüpspor[/COLOR] - [COLOR lime]beIN Sports 1[/COLOR] [COLOR orange][tr][/COLOR]",
-      "myresolve": "sansat@@91@@TR",
+      "title": "[COLOR cyan][02/01 18:00][/COLOR] [COLOR gold]Wisconsin vs Oklahoma[/COLOR] - [COLOR lime]ABC[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Jan 18:00 | Turkey Super Lig | Football | Lang: TR"
+      "info": "02-Jan 18:00 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][02/01 18:30][/COLOR] [COLOR gold]Exeter Chiefs vs Leicester Tigers[/COLOR] - [COLOR lime]Sportsnet World[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@85@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 18:30 | Premiership Rugby | Rugby | Lang: CA"
     },
     {
       "title": "[COLOR cyan][02/01 20:00][/COLOR] [COLOR gold]Volendam vs PSV[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][nl][/COLOR]",
@@ -78,6 +106,27 @@
       "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
       "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
       "info": "02-Jan 20:00 | Netherlands Eredivisie | Football | Lang: NL"
+    },
+    {
+      "title": "[COLOR cyan][02/01 21:30][/COLOR] [COLOR gold]Louisiana Tech vs Memphis[/COLOR] - [COLOR lime]ABC[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 21:30 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][03/01 13:00][/COLOR] [COLOR gold]Rangers vs Celtic[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
+      "myresolve": "sansat@@20@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 13:00 | Scotland Scottish Premiership | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][03/01 15:30][/COLOR] [COLOR gold]St. Mirren vs Aberdeen[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
+      "myresolve": "sansat@@20@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 15:30 | Scotland Scottish Premiership | Football | Lang: DE"
     }
   ]
 }

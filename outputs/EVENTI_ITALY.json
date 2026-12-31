@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-31 02:42:42",
+  "last_update": "2026-12-31 10:56:04",
   "items": [
     {
       "title": "[COLOR cyan][02/01 12:30][/COLOR] [COLOR gold]Cagliari vs Genoa[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
@@ -31,6 +31,13 @@
       "info": "02-Jan 18:00 | Italy Serie A | Football | Lang: IT"
     },
     {
+      "title": "[COLOR cyan][02/01 18:00][/COLOR] [COLOR gold]Roma vs Frosinone[/COLOR] - [COLOR lime]TLN[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@84@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 18:00 | Italy Serie A | Football | Lang: CA"
+    },
+    {
       "title": "[COLOR cyan][02/01 20:45][/COLOR] [COLOR gold]Monza vs Milan[/COLOR] - [COLOR lime]TNT Sports 2[/COLOR] [COLOR orange][gb][/COLOR]",
       "myresolve": "sansat@@2@@GB",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
@@ -43,6 +50,55 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "02-Jan 20:45 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][02/01 20:45][/COLOR] [COLOR gold]Monza vs Milan[/COLOR] - [COLOR lime]TLN[/COLOR] [COLOR orange][ca][/COLOR]",
+      "myresolve": "sansat@@84@@CA",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "02-Jan 20:45 | Italy Serie A | Football | Lang: CA"
+    },
+    {
+      "title": "[COLOR cyan][03/01 12:30][/COLOR] [COLOR gold]Internazionale vs Sassuolo[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
+      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
+      "info": "03-Jan 12:30 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Udinese vs Atalanta[/COLOR] - [COLOR lime]DAZN2[/COLOR] [COLOR orange][it][/COLOR]",
+      "myresolve": "sansat@@46@@IT",
+      "thumbnail": "https://3038.images-vfp2.ott.kaltura.com/Service.svc/GetImage/p/3038/entry_id/8395aa532bfc4e01b91098ff5bcd18d0/version/1",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "03-Jan 15:00 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 15:00][/COLOR] [COLOR gold]Como vs Lecce[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
+      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
+      "info": "03-Jan 15:00 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 18:00][/COLOR] [COLOR gold]Parma vs Napoli[/COLOR] - [COLOR lime]Sky Sport Calcio[/COLOR] [COLOR orange][it][/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 18:00 | Italy Serie A | Football | Lang: IT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 20:45][/COLOR] [COLOR gold]Bologna vs Juventus[/COLOR] - [COLOR lime]TNT Sports 1[/COLOR] [COLOR orange][gb][/COLOR]",
+      "myresolve": "sansat@@1@@GB",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 20:45 | Italy Serie A | Football | Lang: GB"
+    },
+    {
+      "title": "[COLOR cyan][03/01 20:45][/COLOR] [COLOR gold]Bologna vs Juventus[/COLOR] - [COLOR lime]DAZN1[/COLOR] [COLOR orange][it][/COLOR]",
+      "myresolve": "sansat@@47@@IT",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/DAZN_1.svg/512px-DAZN_1.svg.png",
+      "fanart": "https://static.vecteezy.com/system/resources/previews/041/446/736/non_2x/italy-national-flag-free-png.png",
+      "info": "03-Jan 20:45 | Italy Serie A | Football | Lang: IT"
     }
   ]
 }

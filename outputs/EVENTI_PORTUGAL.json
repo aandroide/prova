@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2026-12-31 02:42:42",
+  "last_update": "2026-12-31 10:56:04",
   "items": [
     {
       "title": "[COLOR cyan][31/12 12:00][/COLOR] [COLOR gold]Felgueiras 1932 vs Estrela[/COLOR] - [COLOR lime]Canal 11[/COLOR] [COLOR orange][pt][/COLOR]",
@@ -15,6 +15,34 @@
       "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
       "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
       "info": "02-Jan 21:30 | Portugal Primeira Liga | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 16:30][/COLOR] [COLOR gold]Farense vs Académica[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@21@@PT",
+      "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "03-Jan 16:30 | Portugal Taça de Portugal | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 16:30][/COLOR] [COLOR gold]Moreirense vs Academico Viseu[/COLOR] - [COLOR lime]V+ TVI[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@22@@PT",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "03-Jan 16:30 | Portugal Primeira Liga | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 19:00][/COLOR] [COLOR gold]Gil Vicente vs Sporting Braga[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@21@@PT",
+      "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "03-Jan 19:00 | Portugal Taça de Portugal | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][03/01 21:30][/COLOR] [COLOR gold]Vitória Guimarães vs Rio Ave[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@21@@PT",
+      "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "03-Jan 21:30 | Portugal Primeira Liga | Football | Lang: PT"
     }
   ]
 }
