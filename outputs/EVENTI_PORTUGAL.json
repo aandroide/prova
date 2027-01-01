@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2027-01-01 08:20:19",
+  "last_update": "2027-01-01 17:25:10",
   "items": [
     {
       "title": "[COLOR cyan][02/01 21:30][/COLOR] [COLOR gold]Sporting CP vs Santa Clara[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
@@ -36,6 +36,13 @@
       "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
       "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
       "info": "03-Jan 21:30 | Portugal Primeira Liga | Football | Lang: PT"
+    },
+    {
+      "title": "[COLOR cyan][04/01 21:15][/COLOR] [COLOR gold]Estoril vs Maritimo[/COLOR] - [COLOR lime]Sport TV1[/COLOR] [COLOR orange][pt][/COLOR]",
+      "myresolve": "sansat@@21@@PT",
+      "thumbnail": "https://r2.thesportsdb.com/images/media/channel/logo/vy9kl11700902598.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/pt-circle-01.png",
+      "info": "04-Jan 21:15 | Portugal Primeira Liga | Football | Lang: PT"
     }
   ]
 }

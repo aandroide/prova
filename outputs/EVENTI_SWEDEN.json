@@ -1,6 +1,6 @@
 {
   "SetViewMode": "55",
-  "last_update": "2027-01-01 08:20:19",
+  "last_update": "2027-01-01 17:25:10",
   "items": [
     {
       "title": "[COLOR cyan][02/01 15:15][/COLOR] [COLOR gold]Lulea HF vs IF Bjorkloven[/COLOR] - [COLOR lime]TV4 Sport Live 1[/COLOR] [COLOR orange][se][/COLOR]",
@@ -57,6 +57,13 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "02-Jan 18:00 | Sweden Hockeyallsvenskan | Hockey | Lang: SE"
+    },
+    {
+      "title": "[COLOR cyan][04/01 18:00][/COLOR] [COLOR gold]Leksands IF vs Vimmerby HC[/COLOR] - [COLOR lime]TV4 Hockey[/COLOR] [COLOR orange][se][/COLOR]",
+      "myresolve": "sansat@@65@@SE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "04-Jan 18:00 | Sweden Hockeyallsvenskan | Hockey | Lang: SE"
     }
   ]
 }

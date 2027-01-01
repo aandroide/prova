@@ -1,14 +1,7 @@
 {
   "SetViewMode": "55",
-  "last_update": "2027-01-01 08:20:19",
+  "last_update": "2027-01-01 17:25:10",
   "items": [
-    {
-      "title": "[COLOR cyan][01/01 15:00][/COLOR] [COLOR gold]NEOM vs Al-Ahli[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
-      "myresolve": "sansat@@20@@DE",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "01-Jan 15:00 | Saudi Arabia Pro League | Football | Lang: DE"
-    },
     {
       "title": "[COLOR cyan][01/01 17:30][/COLOR] [COLOR gold]Al Nassr vs Al Hilal[/COLOR] - [COLOR lime]Sportdigital FUSSBALL[/COLOR] [COLOR orange][de][/COLOR]",
       "myresolve": "sansat@@20@@DE",
@@ -52,13 +45,6 @@
       "info": "02-Jan 13:30 | Scotland Scottish Premiership | Football | Lang: US"
     },
     {
-      "title": "[COLOR cyan][02/01 13:30][/COLOR] [COLOR gold]Galatasaray vs Fenerbahce[/COLOR] - [COLOR lime]beIN Sports 1[/COLOR] [COLOR orange][tr][/COLOR]",
-      "myresolve": "sansat@@91@@TR",
-      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
-      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
-      "info": "02-Jan 13:30 | Turkey Super Lig | Football | Lang: TR"
-    },
-    {
       "title": "[COLOR cyan][02/01 16:05][/COLOR] [COLOR gold]Bath vs Saracens[/COLOR] - [COLOR lime]Sportsnet World[/COLOR] [COLOR orange][ca][/COLOR]",
       "myresolve": "sansat@@85@@CA",
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
@@ -85,13 +71,6 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "02-Jan 18:30 | Premiership Rugby | Rugby | Lang: CA"
-    },
-    {
-      "title": "[COLOR cyan][02/01 20:00][/COLOR] [COLOR gold]Volendam vs PSV[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][nl][/COLOR]",
-      "myresolve": "sansat@@88@@NL",
-      "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
-      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
-      "info": "02-Jan 20:00 | Netherlands Eredivisie | Football | Lang: NL"
     },
     {
       "title": "[COLOR cyan][02/01 21:30][/COLOR] [COLOR gold]Louisiana Tech vs Memphis[/COLOR] - [COLOR lime]ABC[/COLOR] [COLOR orange][us][/COLOR]",
@@ -141,6 +120,27 @@
       "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
       "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
       "info": "03-Jan 15:45 | Switzerland National League | Hockey | Lang: SE"
+    },
+    {
+      "title": "[COLOR cyan][04/01 02:00][/COLOR] [COLOR gold]Wisconsin Whitewater vs Cortland[/COLOR] - [COLOR lime]ESPN[/COLOR] [COLOR orange][us][/COLOR]",
+      "myresolve": "sansat@@81@@US",
+      "thumbnail": "https://www.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png",
+      "fanart": "https://vectorflags.s3.amazonaws.com/flags/nl-circle-01.png",
+      "info": "04-Jan 02:00 | NCAA | American Football | Lang: US"
+    },
+    {
+      "title": "[COLOR cyan][04/01 14:00][/COLOR] [COLOR gold]Stuttgart vs Austria Lustenau[/COLOR] - [COLOR lime]Sky Sport Bundesliga 1[/COLOR] [COLOR orange][de][/COLOR]",
+      "myresolve": "sansat@@11@@DE",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "04-Jan 14:00 | World Club Friendly | Football | Lang: DE"
+    },
+    {
+      "title": "[COLOR cyan][04/01 19:45][/COLOR] [COLOR gold]Lausanne vs Lions Zurich[/COLOR] - [COLOR lime]MTV Urheilu 1[/COLOR] [COLOR orange][fi][/COLOR]",
+      "myresolve": "sansat@@71@@FI",
+      "thumbnail": "https://cdn-icons-png.flaticon.com/512/3524/3524659.png",
+      "fanart": "https://www.stadiotardini.it/wp-content/uploads/2016/12/mandrakata.jpg",
+      "info": "04-Jan 19:45 | Switzerland National League | Hockey | Lang: FI"
     }
   ]
 }
